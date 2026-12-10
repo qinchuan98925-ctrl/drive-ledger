@@ -1,0 +1,8 @@
+{
+  "app_id": "cli_xxxxxxxxxxxxxxxx",
+  "app_secret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "spreadsheet_token": "A1ROsHwLEhWpoStyeLfcUqzNnhc",
+  "sheet_name": "工作表 1",
+  "first_data_row": 3,
+  "last_data_row": 53
+}
