@@ -1,0 +1,5742 @@
+{
+ "meta": {
+  "source": "Geek Dept_移动硬盘使用情况.xlsx",
+  "generatedFrom": "drives_source.xlsx",
+  "legend": {
+   "灰": "永久出库",
+   "红": "使用中",
+   "黄": "暂时找不到",
+   "粉": "客户",
+   "无底色": "在库"
+  },
+  "note": "状态取自 xlsx「状态」列单元格底色（权威）；流水按时间线解析。照片来自「序列号」「照片」两列。"
+ },
+ "devices": [
+  {
+   "id": "D01",
+   "nameEn": "Crucial X9 Pro  SSD(1TB)12#",
+   "nameCn": "英睿达 X9 Pro 固态硬盘 (1TB)12#",
+   "serial": "",
+   "brand": "Crucial 英睿达",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D01_p1.jpg",
+     "thumb": "photos/thumbs/D01_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D01_s1.jpg",
+     "thumb": "photos/thumbs/D01_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250531入库 经办人:kinsang",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-06-06",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "FIFI",
+     "project": "Burberry CVD",
+     "note": "20250606出库Burberry CVD 经办人:kinsang to FIFI",
+     "sortKey": "2025-06-06"
+    },
+    {
+     "date": "2025-07-21",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": "1",
+     "note": "202500721入库 经办人:kinsang",
+     "sortKey": "2025-07-21"
+    },
+    {
+     "date": "2025-09-15",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "靖雯HK",
+     "project": "to靖雯HK",
+     "note": "20250915 出库to靖雯HK 经办人:楚涵",
+     "sortKey": "2025-09-15"
+    },
+    {
+     "date": "2025-09-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20250922 入库 经办人:楚涵",
+     "sortKey": "2025-09-22"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-03-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Moose Knuckles",
+     "note": "20260309 出库 Moose Knuckles 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "入库 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring",
+     "note": "20260328 出库 Cartier spring 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260328 入库 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-04-01",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "NIKE SU26",
+     "note": "20260401 出库 NIKE SU26 经办人 楚涵",
+     "sortKey": "2026-04-01"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-10-19",
+     "action": "CHECK",
+     "keyword": "检查在库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20261019 检查在库 经办人 kinsang",
+     "sortKey": "2026-10-19"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Nike icon 自用",
+     "note": "20261020 出库 经办人 志荣  for Nike icon 自用",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人 楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "nameEn": "Crucial X9 Pro  SSD(1TB)14#",
+   "nameCn": "英睿达 X9 Pro 固态硬盘 (1TB)14#",
+   "serial": "",
+   "brand": "Crucial 英睿达",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D02_p1.jpg",
+     "thumb": "photos/thumbs/D02_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D02_s1.jpg",
+     "thumb": "photos/thumbs/D02_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250531入库 经办人:kinsang",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-06-06",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "FIFI",
+     "project": "Burberry CVD",
+     "note": "20250606 出库 Burberry CVD 经办人:kinsang to FIFI",
+     "sortKey": "2025-06-06"
+    },
+    {
+     "date": "2025-07-21",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": "1",
+     "note": "202500721入库 经办人:kinsang",
+     "sortKey": "2025-07-21"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-10-19",
+     "action": "CHECK",
+     "keyword": "检查在库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20261019 检查在库 经办人 kinsang",
+     "sortKey": "2026-10-19"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261111 入库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-11"
+    },
+    {
+     "date": "2026-11-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "卡姐",
+     "project": "Gucci 27CNY",
+     "note": "20261128 出库 Gucci 27CNY 经办人 志荣to卡姐",
+     "sortKey": "2026-11-28"
+    },
+    {
+     "date": "2026-12-07",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20261207 入库 经办人 志荣",
+     "sortKey": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "nameEn": "Crucial X9 Pro  SSD(1TB) 08#",
+   "nameCn": "英睿达 X9 Pro 固态硬盘 (1TB) 08#",
+   "serial": "",
+   "brand": "Crucial 英睿达",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D03_p1.jpg",
+     "thumb": "photos/thumbs/D03_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D03_s1.jpg",
+     "thumb": "photos/thumbs/D03_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-03-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Moose Knuckles",
+     "note": "20260309 出库 Moose Knuckles 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "入库 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring",
+     "note": "20260328 出库 Cartier spring 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260328 入库 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-04-01",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "NIKE SU26",
+     "note": "20260401 出库 NIKE SU26 经办人 楚涵",
+     "sortKey": "2026-04-01"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-10-19",
+     "action": "CHECK",
+     "keyword": "检查在库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20261019 检查在库 经办人 kinsang",
+     "sortKey": "2026-10-19"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-09",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": "NIKE BB SP27",
+     "note": "20261109 入库 NIKE BB SP27 经办人 志荣",
+     "sortKey": "2026-11-09"
+    },
+    {
+     "date": "2026-11-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "卡姐",
+     "project": "Gucci 27CNY",
+     "note": "20261128 出库 Gucci 27CNY 经办人 志荣to卡姐",
+     "sortKey": "2026-11-28"
+    },
+    {
+     "date": "2026-12-07",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20261207 入库 经办人 志荣",
+     "sortKey": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "D04",
+   "nameEn": "SAMSUNG T7 (1TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(1TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [],
+   "serials": [
+    {
+     "src": "photos/D04_s1.jpg",
+     "thumb": "photos/thumbs/D04_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-09-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": "新",
+     "note": "20260923新入库 经办人 kinsang",
+     "sortKey": "2026-09-23"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-09",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": "Nike BB SP27",
+     "note": "20261109 入库 Nike BB SP27 经办人 志荣",
+     "sortKey": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "D05",
+   "nameEn": "SAMSUNG T7 SHIELD 2T",
+   "nameCn": "三星 T7 SHIELD 2T 黑色",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D05_p1.jpg",
+     "thumb": "photos/thumbs/D05_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D05_s1.jpg",
+     "thumb": "photos/thumbs/D05_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": null,
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "10 messika平面后期",
+     "project": "kinsang",
+     "note": "出库 kinsang to 10 messika平面后期",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-03-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Moose Knuckles",
+     "note": "20260309 出库 Moose Knuckles 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "入库 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": "2026-04-30",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "NIKE_W2 平面后期",
+     "project": null,
+     "note": "20260430 出库 经办人 裤裤 to NIKE_W2 平面后期",
+     "sortKey": "2026-04-30"
+    },
+    {
+     "date": "2026-05-25",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260525 入库 经办人 裤裤",
+     "sortKey": "2026-05-25"
+    },
+    {
+     "date": "2026-10-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20261023 入库 经办人 kinsang",
+     "sortKey": "2026-10-23"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261111 入库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-11"
+    },
+    {
+     "date": "2026-11-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Armani 27CNY",
+     "note": "20261126 出库 Armani 27CNY 经办人楚涵",
+     "sortKey": "2026-11-26"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人 楚涵",
+     "sortKey": "2026-12-10"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "ZRAR",
+     "note": "20261210 ZRAR出库 经办人楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "nameEn": "SAMSUNG T7 SHIELD 2T",
+   "nameCn": "三星 T7 SHIELD 2T 白色",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D06_p1.jpg",
+     "thumb": "photos/thumbs/D06_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D06_s1.jpg",
+     "thumb": "photos/thumbs/D06_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-09-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "后期制片 天猫 平面后期",
+     "project": null,
+     "note": "20250926 出库 经办人 kinsang to 后期制片 天猫 平面后期",
+     "sortKey": "2025-09-26"
+    },
+    {
+     "date": "2025-10-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251012 入库 经办人 裤裤",
+     "sortKey": "2025-10-12"
+    },
+    {
+     "date": "2025-10-13",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "NIKE HO25 FAST",
+     "project": null,
+     "note": "20251013 出库 经办人 裤裤 to NIKE HO25 FAST",
+     "sortKey": "2025-10-13"
+    },
+    {
+     "date": "2025-10-13",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251013 入库 经办人 裤裤",
+     "sortKey": "2025-10-13"
+    },
+    {
+     "date": "2025-10-30",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "alice 迪桑特GOLF平面后期",
+     "project": null,
+     "note": "20251030 出库 经办人 kinsang to alice 迪桑特GOLF平面后期",
+     "sortKey": "2025-10-30"
+    },
+    {
+     "date": "2025-12-04",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251204 入库 经办人 裤裤",
+     "sortKey": "2025-12-04"
+    },
+    {
+     "date": "2026-04-22",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "BBR 平面后期 SPRING",
+     "project": "6",
+     "note": "202604226 出库 经办人 kinsang to BBR 平面后期 SPRING",
+     "sortKey": "2026-04-22"
+    },
+    {
+     "date": "2026-07-18",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20260718 入库 经办人 kinsang",
+     "sortKey": "2026-07-18"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY 平面DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY 平面DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-11-06",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "kinsang",
+     "note": "20261106 入库 kinsang",
+     "sortKey": "2026-11-06"
+    },
+    {
+     "date": "2026-12-05",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "NINA",
+     "project": "BBR27CNY",
+     "note": "20261205 出库 BBR27CNY to NINA 经办人 kinsang",
+     "sortKey": "2026-12-05"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人 楚涵",
+     "sortKey": "2026-12-10"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "ZRAR",
+     "note": "20261210 ZRAR出库 经办人楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "nameEn": "Samsung Portable SSD T7(1TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(1TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D07_p1.jpg",
+     "thumb": "photos/thumbs/D07_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D07_s1.jpg",
+     "thumb": "photos/thumbs/D07_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-11-18",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "李健身",
+     "target": "salomon 后期",
+     "project": "salomon 后期",
+     "note": "20251118 出库 经办人 李健身to salomon 后期",
+     "sortKey": "2025-11-18"
+    },
+    {
+     "date": "2026-01-08",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "Gemma NIKE TMALL 平面后期",
+     "project": null,
+     "note": "20260108 出库 经办人 裤裤 to Gemma NIKE TMALL 平面后期",
+     "sortKey": "2026-01-08"
+    },
+    {
+     "date": "2026-01-30",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260130 入库 经办人 裤裤",
+     "sortKey": "2026-01-30"
+    },
+    {
+     "date": "2026-03-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "spring 小剪刀 平面后期",
+     "project": null,
+     "note": "20260312 出库 经办人 裤裤  to spring 小剪刀 平面后期",
+     "sortKey": "2026-03-12"
+    },
+    {
+     "date": "2026-04-09",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260409 入库 经办人 裤裤",
+     "sortKey": "2026-04-09"
+    },
+    {
+     "date": "2026-04-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "卡姐 LULU_UVP 平面后期",
+     "project": null,
+     "note": "20260410 出库 经办人 裤裤 to 卡姐 LULU_UVP 平面后期",
+     "sortKey": "2026-04-10"
+    },
+    {
+     "date": "2026-05-26",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20260526 入库 经办人 楚涵",
+     "sortKey": "2026-05-26"
+    },
+    {
+     "date": "2026-07-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "ALICE NIKE_FA26_B2 平面后期",
+     "project": null,
+     "note": "20260710 出库 经办人 裤裤 to ALICE NIKE_FA26_B2 平面后期",
+     "sortKey": "2026-07-10"
+    },
+    {
+     "date": "2026-07-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260722 入库 经办人 裤裤",
+     "sortKey": "2026-07-22"
+    },
+    {
+     "date": "2026-09-16",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260916 离家出走",
+     "sortKey": "2026-09-16"
+    }
+   ]
+  },
+  {
+   "id": "D08",
+   "nameEn": "Samsung Portable SSD T5(500GB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T5(500GB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "500GB",
+    "gb": 500
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "暂时找不到",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D08_p1.jpg",
+     "thumb": "photos/thumbs/D08_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D08_s1.jpg",
+     "thumb": "photos/thumbs/D08_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-10-19",
+     "action": "LOST",
+     "keyword": "找不到",
+     "person": null,
+     "target": null,
+     "project": "检查不在库( )",
+     "note": "20261019 检查不在库(找不到)",
+     "sortKey": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "D09",
+   "nameEn": "Samsung Portable SSD T7(2TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(2TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D09_p1.jpg",
+     "thumb": "photos/thumbs/D09_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D09_s1.jpg",
+     "thumb": "photos/thumbs/D09_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-10-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "NIKE TMALL 平面后期",
+     "project": null,
+     "note": "20251009 出库 经办人 kinsang to NIKE TMALL 平面后期",
+     "sortKey": "2025-10-09"
+    },
+    {
+     "date": "2025-10-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251012 入库 经办人 裤裤",
+     "sortKey": "2025-10-12"
+    },
+    {
+     "date": "2025-12-31",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "NIKE TMALL 平面后期",
+     "project": null,
+     "note": "20251231 出库 经办人 裤裤 to NIKE TMALL 平面后期",
+     "sortKey": "2025-12-31"
+    },
+    {
+     "date": "2026-01-30",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260130 入库 经办人 裤裤",
+     "sortKey": "2026-01-30"
+    },
+    {
+     "date": "2026-03-29",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "gemma cartier 26spring后期",
+     "project": "李健笙",
+     "note": "20260329 出库 李健笙 to gemma cartier 26spring后期",
+     "sortKey": "2026-03-29"
+    },
+    {
+     "date": "2026-05-08",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260508 入库  经办人 裤裤",
+     "sortKey": "2026-05-08"
+    },
+    {
+     "date": "2026-06-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "spring gucci cvd26 平面后期",
+     "project": null,
+     "note": "20260628 出库 经办人 kinsang to spring gucci cvd26 平面后期",
+     "sortKey": "2026-06-28"
+    },
+    {
+     "date": "2026-07-07",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260707 入库 经办人 裤裤",
+     "sortKey": "2026-07-07"
+    },
+    {
+     "date": "2026-10-22",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "Moncler 卓欣",
+     "note": "20261022 Moncler入庫 卓欣",
+     "sortKey": "2026-10-22"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261111 入库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-11"
+    },
+    {
+     "date": "2026-11-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261120 出库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-20"
+    },
+    {
+     "date": "2026-11-24",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261124 入库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-24"
+    },
+    {
+     "date": "2026-12-03",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "SPRING",
+     "project": "GUCCI27CNY",
+     "note": "20261203 出库 GUCCI27CNY to SPRING 经办人 kinsang",
+     "sortKey": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "nameEn": "Samsung Portable SSD T7(1TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(1TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D10_p1.jpg",
+     "thumb": "photos/thumbs/D10_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D10_s1.jpg",
+     "thumb": "photos/thumbs/D10_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-07-17",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "Spring Nike DY 平面后期",
+     "project": null,
+     "note": "20250717 出库 经办人 kinsang to Spring Nike DY 平面后期",
+     "sortKey": "2025-07-17"
+    },
+    {
+     "date": "2025-08-29",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250829 入库 经办人 kinsang",
+     "sortKey": "2025-08-29"
+    },
+    {
+     "date": "2025-11-18",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": null,
+     "project": "李健身 salomon 模特片 给 spring",
+     "note": "20251118 出库 李健身 salomon 模特片 给 spring",
+     "sortKey": "2025-11-18"
+    },
+    {
+     "date": "2026-03-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260310 入库 经办人 裤裤",
+     "sortKey": "2026-03-10"
+    },
+    {
+     "date": "2026-03-29",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "gemma cartier 26spring静物后期",
+     "project": "李健笙",
+     "note": "20260329 出库 李健笙 to gemma cartier 26spring静物后期",
+     "sortKey": "2026-03-29"
+    },
+    {
+     "date": "2026-05-08",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260508 入库 经办人 裤裤",
+     "sortKey": "2026-05-08"
+    },
+    {
+     "date": "2026-07-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "NINA NIKE_FA26 平面后期",
+     "project": null,
+     "note": "20260702 出库 经办人 裤裤 to NINA NIKE_FA26 平面后期",
+     "sortKey": "2026-07-02"
+    },
+    {
+     "date": "2026-07-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260722 入库 经办人 裤裤",
+     "sortKey": "2026-07-22"
+    },
+    {
+     "date": "2026-11-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261120 出库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-20"
+    },
+    {
+     "date": "2026-11-24",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261124 入库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "D11",
+   "nameEn": "Samsung Portable SSD T5(1TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T5(1TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D11_p1.jpg",
+     "thumb": "photos/thumbs/D11_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D11_s1.jpg",
+     "thumb": "photos/thumbs/D11_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "tracy lllm 客户",
+     "project": null,
+     "note": "20250604出库 经办人:kinsang to tracy lllm 客户",
+     "sortKey": "2025-06-04"
+    },
+    {
+     "date": "2025-06-19",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250619入库 经办人:kinsang",
+     "sortKey": "2025-06-19"
+    },
+    {
+     "date": "2025-07-05",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "NIKE天猫平面后期",
+     "project": null,
+     "note": "20250705出库 经办人:kinsang to NIKE天猫平面后期",
+     "sortKey": "2025-07-05"
+    },
+    {
+     "date": "2025-07-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250728入库 经办人:kinsang",
+     "sortKey": "2025-07-28"
+    },
+    {
+     "date": "2025-07-30",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "NIKE FAST DY平面后期",
+     "project": null,
+     "note": "20250730 出库 经办人:kinsang to NIKE FAST DY平面后期",
+     "sortKey": "2025-07-30"
+    },
+    {
+     "date": "2025-08-29",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250829 入库 经办人:kinsang",
+     "sortKey": "2025-08-29"
+    },
+    {
+     "date": "2025-09-19",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "NIKE 天猫 平面后期",
+     "project": null,
+     "note": "20250919 出库 经办人 kinsang to NIKE 天猫 平面后期",
+     "sortKey": "2025-09-19"
+    },
+    {
+     "date": "2025-10-17",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251017 入库 经办人:裤裤",
+     "sortKey": "2025-10-17"
+    },
+    {
+     "date": "2025-12-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "Descente 平面后期",
+     "project": null,
+     "note": "20251202 出库 经办人 裤裤 to Descente 平面后期",
+     "sortKey": "2025-12-02"
+    },
+    {
+     "date": "2026-03-03",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260303 入库 经办人 裤裤",
+     "sortKey": "2026-03-03"
+    },
+    {
+     "date": "2026-04-14",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "Alice NIKE W1B2 平面后期",
+     "project": null,
+     "note": "20260414 出库 经办人 裤裤 to Alice NIKE W1B2 平面后期",
+     "sortKey": "2026-04-14"
+    },
+    {
+     "date": "2026-04-18",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260418 入库 经办人 裤裤",
+     "sortKey": "2026-04-18"
+    },
+    {
+     "date": "2026-04-22",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "descent 平面后期 alice",
+     "project": "4",
+     "note": "202604224出库 经办人 kinsang to descent 平面后期 alice",
+     "sortKey": "2026-04-22"
+    },
+    {
+     "date": "2026-10-19",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20261019 入库 经办人 kinsang",
+     "sortKey": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "D12",
+   "nameEn": "Samsung Portable SSD T7(1TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(1TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D12_p1.jpg",
+     "thumb": "photos/thumbs/D12_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D12_s1.jpg",
+     "thumb": "photos/thumbs/D12_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "tracy lllm 平面后期",
+     "project": null,
+     "note": "20250604出库 经办人:kinsang to tracy lllm 平面后期",
+     "sortKey": "2025-06-04"
+    },
+    {
+     "date": "2025-06-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250612入库 经办人:kinsang",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-07-01",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "FIFI",
+     "project": null,
+     "note": "20250701出库 经办人:kinsang to FIFI",
+     "sortKey": "2025-07-01"
+    },
+    {
+     "date": "2025-08-04",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250804入库 经办人:kinsang",
+     "sortKey": "2025-08-04"
+    },
+    {
+     "date": "2025-09-21",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "NIKE 天猫 平面后期",
+     "project": null,
+     "note": "20250921 出库 经办人 kinsang to NIKE 天猫 平面后期",
+     "sortKey": "2025-09-21"
+    },
+    {
+     "date": "2025-10-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251012 入库 经办人:裤裤",
+     "sortKey": "2025-10-12"
+    },
+    {
+     "date": "2025-10-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "NIKE HO25 FAST",
+     "project": null,
+     "note": "20251012 出库 经办人:裤裤 to NIKE HO25 FAST",
+     "sortKey": "2025-10-12"
+    },
+    {
+     "date": "2025-11-05",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "spring 萨洛蒙 平面后期",
+     "project": null,
+     "note": "20251105 出库 经办人 kinsang to spring 萨洛蒙 平面后期",
+     "sortKey": "2025-11-05"
+    },
+    {
+     "date": "2025-11-18",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "逸林 maje cny",
+     "project": null,
+     "note": "20251118 出库 经办人 kinsang to 逸林 maje cny",
+     "sortKey": "2025-11-18"
+    },
+    {
+     "date": "2025-12-04",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251204 入库 经办人 裤裤",
+     "sortKey": "2025-12-04"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "小剪刀 平面后期",
+     "project": null,
+     "note": "20251222 出库 经办人 kinsang to 小剪刀 平面后期",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2025-02-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250202 入库 经办人:kinsang",
+     "sortKey": "2025-02-02"
+    },
+    {
+     "date": "2026-04-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "NIKE SU26W1B1 to spring 平面后期",
+     "project": null,
+     "note": "20260409 出库 经办人:裤裤 to NIKE SU26W1B1 to spring 平面后期",
+     "sortKey": "2026-04-09"
+    },
+    {
+     "date": "2026-04-15",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260415 入库 经办人 裤裤",
+     "sortKey": "2026-04-15"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY 平面DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY 平面DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-11-03",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": null,
+     "target": null,
+     "project": "Burberry 27CNY客户",
+     "note": "20261103 离家出走 Burberry 27CNY客户",
+     "sortKey": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "D13",
+   "nameEn": "Crucial X9 Pro  SSD(1TB) 13#",
+   "nameCn": "英睿达 X9 Pro 固态硬盘 (1TB) 13#",
+   "serial": "",
+   "brand": "Crucial 英睿达",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D13_p1.jpg",
+     "thumb": "photos/thumbs/D13_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D13_s1.jpg",
+     "thumb": "photos/thumbs/D13_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-30",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "MESSIKA BTS",
+     "note": "20250630 出库 MESSIKA BTS 经办人:志荣",
+     "sortKey": "2025-06-30"
+    },
+    {
+     "date": "2025-07-01",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250701 入库 经办人:志荣",
+     "sortKey": "2025-07-01"
+    },
+    {
+     "date": "2025-07-08",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "nike fast 后期",
+     "project": null,
+     "note": "20250708 出库 经办人:kinsang to nike fast 后期",
+     "sortKey": "2025-07-08"
+    },
+    {
+     "date": "2025-07-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250728入库 经办人:kinsang",
+     "sortKey": "2025-07-28"
+    },
+    {
+     "date": "2025-09-15",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "靖雯HK",
+     "project": "to靖雯HK",
+     "note": "20250915 出库to靖雯HK 经办人:楚涵",
+     "sortKey": "2025-09-15"
+    },
+    {
+     "date": "2025-09-22",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": "楚涵",
+     "target": "靖雯to导演",
+     "project": null,
+     "note": "20250922 离家出走 经办人:楚涵to靖雯to导演",
+     "sortKey": "2025-09-22"
+    }
+   ]
+  },
+  {
+   "id": "D14",
+   "nameEn": "Samsung Portable SSD T7(2TB)",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(2TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D14_p1.jpg",
+     "thumb": "photos/thumbs/D14_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D14_s1.jpg",
+     "thumb": "photos/thumbs/D14_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250531 入库 经办人:志荣",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-06-14",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20250614 入庫 经办人:卓欣",
+     "sortKey": "2025-06-14"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "NIKE_FAST_平面拍摄",
+     "project": null,
+     "note": "20250706出库 经办人:kinsang to NIKE_FAST_平面拍摄",
+     "sortKey": "2025-07-06"
+    },
+    {
+     "date": "2025-07-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20250728入库 经办人:kinsang",
+     "sortKey": "2025-07-28"
+    },
+    {
+     "date": "2025-11-21",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": null,
+     "project": null,
+     "note": "20251121出库 经办人:kinsang",
+     "sortKey": "2025-11-21"
+    },
+    {
+     "date": "2025-12-04",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20251204 入库 经办人 裤裤",
+     "sortKey": "2025-12-04"
+    },
+    {
+     "date": "2026-04-22",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "kinsang",
+     "target": "descent 视频后期 alice",
+     "project": "4",
+     "note": "202604224出库 经办人 kinsang to descent 视频后期 alice",
+     "sortKey": "2026-04-22"
+    },
+    {
+     "date": "2026-07-01",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260701 入库 经办人 裤裤",
+     "sortKey": "2026-07-01"
+    },
+    {
+     "date": "2026-10-22",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "Moncler 卓欣",
+     "note": "20261022 Moncler入庫 卓欣",
+     "sortKey": "2026-10-22"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261111 入库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": "D15",
+   "nameEn": "Samsung Portable SSD T7(4TB)\n陈洪备用盘",
+   "nameCn": "三星 Portable SSD 固态硬盘 T7(4TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D15_p1.jpg",
+     "thumb": "photos/thumbs/D15_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D15_s1.jpg",
+     "thumb": "photos/thumbs/D15_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": "陈洪抽屉",
+     "note": "20251222 入库陈洪抽屉 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    }
+   ]
+  },
+  {
+   "id": "D16",
+   "nameEn": "LACIE SSD (4TB)",
+   "nameCn": "莱斯 固态硬盘(4TB)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D16_p1.jpg",
+     "thumb": "photos/thumbs/D16_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D16_s1.jpg",
+     "thumb": "photos/thumbs/D16_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250531 入库 经办人:志荣",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-06-29",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20250629 入库 经办人:卓欣",
+     "sortKey": "2025-06-29"
+    },
+    {
+     "date": "2025-07-01",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "MESSIKA BTS采集",
+     "note": "20250701 出库 MESSIKA BTS采集 经办人:志荣",
+     "sortKey": "2025-07-01"
+    },
+    {
+     "date": "2025-07-01",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250701 入库 经办人:志荣",
+     "sortKey": "2025-07-01"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "程程",
+     "target": null,
+     "project": null,
+     "note": "20250706 入库 经办人 程程",
+     "sortKey": "2025-07-06"
+    },
+    {
+     "date": "2025-12-04",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "内有bv数据",
+     "note": "20251204 入库 内有bv数据",
+     "sortKey": "2025-12-04"
+    },
+    {
+     "date": "2025-12-08",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "GUCCI CNY",
+     "note": "20251208 出库 GUCCI CNY 经办人:楚涵",
+     "sortKey": "2025-12-08"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-03-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Moose Knuckles",
+     "note": "20260309 出库 Moose Knuckles 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": "2026-03-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20260310 入库 经办人 卓欣",
+     "sortKey": "2026-03-10"
+    },
+    {
+     "date": "2026-03-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260320 出库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-20"
+    },
+    {
+     "date": "2026-03-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260323 入库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-23"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring",
+     "note": "20260328 出库 Cartier spring 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260328 入库 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-31",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": null,
+     "project": "BV 520/ QIXI 卓欣",
+     "note": "20260331 出库 BV 520/ QIXI 卓欣",
+     "sortKey": "2026-03-31"
+    },
+    {
+     "date": "2026-04-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260402 入库 卓欣",
+     "sortKey": "2026-04-02"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "BBR 卓欣",
+     "note": "20260424 出庫 BBR 卓欣",
+     "sortKey": "2026-04-24"
+    },
+    {
+     "date": "2026-04-26",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260426 入庫",
+     "sortKey": "2026-04-26"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "OUT",
+     "keyword": "还在使用中",
+     "person": null,
+     "target": null,
+     "project": "回来了但",
+     "note": "20261026 回来了但还在使用中",
+     "sortKey": "2026-10-26"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261111 入库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-11"
+    },
+    {
+     "date": "2026-11-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "BV27CNY",
+     "note": "20261112 出库 BV27CNY 经办人楚涵",
+     "sortKey": "2026-11-12"
+    },
+    {
+     "date": "2026-11-24",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261124 入库  经办人楚涵",
+     "sortKey": "2026-11-24"
+    },
+    {
+     "date": "2026-11-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Armani 27CNY",
+     "note": "20261126 出库 Armani 27CNY 经办人楚涵",
+     "sortKey": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "D17",
+   "nameEn": "LACIE SSD (2TB)",
+   "nameCn": "莱斯 固态硬盘(2TB)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D17_p1.jpg",
+     "thumb": "photos/thumbs/D17_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D17_s1.jpg",
+     "thumb": "photos/thumbs/D17_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-17",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "Jasmine",
+     "target": null,
+     "project": "LLLM后期",
+     "note": "20250517 出库LLLM后期 经办人:Jasmine",
+     "sortKey": "2025-05-17"
+    },
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250531 入库 经办人:志荣",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-06-14",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20250614 入庫 经办人:卓欣",
+     "sortKey": "2025-06-14"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "程程",
+     "target": null,
+     "project": null,
+     "note": "20250706 入库 经办人 程程",
+     "sortKey": "2025-07-06"
+    },
+    {
+     "date": "2025-08-29",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": "卓欣",
+     "target": null,
+     "project": "Cissy Dior視頻",
+     "note": "20250829 出庫 Cissy Dior視頻 经办人:卓欣",
+     "sortKey": "2025-08-29"
+    },
+    {
+     "date": "2025-09-05",
+     "action": "UNKNOWN",
+     "keyword": null,
+     "person": null,
+     "target": null,
+     "project": "在 卓 欣 桌 上",
+     "note": "20250905 在卓欣桌上",
+     "sortKey": "2025-09-05"
+    },
+    {
+     "date": "2025-09-15",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20250915 入库",
+     "sortKey": "2025-09-15"
+    },
+    {
+     "date": "2025-09-15",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "靖雯HK",
+     "project": "to靖雯HK",
+     "note": "20250915 出库to靖雯HK 经办人:楚涵",
+     "sortKey": "2025-09-15"
+    },
+    {
+     "date": "2025-09-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20250922 入库 经办人:楚涵",
+     "sortKey": "2025-09-22"
+    },
+    {
+     "date": "2025-11-05",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Messika Interview DIT",
+     "note": "20251105 出库 Messika Interview DIT 经办人:卓欣",
+     "sortKey": "2025-11-05"
+    },
+    {
+     "date": "2025-11-26",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251126 入库 经办人 卓欣",
+     "sortKey": "2025-11-26"
+    },
+    {
+     "date": "2025-12-08",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "GUCCI CNY",
+     "note": "20251208 出库 GUCCI CNY 经办人:楚涵",
+     "sortKey": "2025-12-08"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣2",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣2",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-03-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Moose Knuckles",
+     "note": "20260309 出库 Moose Knuckles 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": "2026-03-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20260310 入库 经办人 卓欣",
+     "sortKey": "2026-03-10"
+    },
+    {
+     "date": "2026-03-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260320 出库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-20"
+    },
+    {
+     "date": "2026-03-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260323 入库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-23"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring",
+     "note": "20260328 出库 Cartier spring 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260328 入库 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-31",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": null,
+     "project": "BV 520/ QIXI 卓欣",
+     "note": "20260331 出库 BV 520/ QIXI 卓欣",
+     "sortKey": "2026-03-31"
+    },
+    {
+     "date": "2026-04-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260402 入库 卓欣",
+     "sortKey": "2026-04-02"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "BBR 卓欣",
+     "note": "20260424 出庫 BBR 卓欣",
+     "sortKey": "2026-04-24"
+    },
+    {
+     "date": "2026-04-26",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260426 入庫",
+     "sortKey": "2026-04-26"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "OUT",
+     "keyword": "还在使用中",
+     "person": null,
+     "target": null,
+     "project": "回来了但",
+     "note": "20261026 回来了但还在使用中",
+     "sortKey": "2026-10-26"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261111 入库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-11"
+    },
+    {
+     "date": "2026-11-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "BV27CNY",
+     "note": "20261112 出库 BV27CNY 经办人楚涵",
+     "sortKey": "2026-11-12"
+    },
+    {
+     "date": "2026-11-24",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261124 入库  经办人楚涵",
+     "sortKey": "2026-11-24"
+    },
+    {
+     "date": "2026-11-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Armani 27CNY",
+     "note": "20261126 出库 Armani 27CNY 经办人楚涵",
+     "sortKey": "2026-11-26"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人 楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D18",
+   "nameEn": "LACIE SSD (2TB)",
+   "nameCn": "莱斯 固态硬盘(2TB)",
+   "serial": "序列号贴纸已掉",
+   "brand": "LaCie 莱斯",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D18_p1.jpg",
+     "thumb": "photos/thumbs/D18_p1.jpg"
+    }
+   ],
+   "serials": [],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250531 入库 经办人:志荣",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-06-14",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20250614 入庫 经办人:卓欣",
+     "sortKey": "2025-06-14"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "程程",
+     "target": null,
+     "project": null,
+     "note": "20250706 入库 经办人 程程",
+     "sortKey": "2025-07-06"
+    },
+    {
+     "date": "2025-09-15",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "靖雯HK",
+     "project": "to靖雯HK",
+     "note": "20250915 出库to靖雯HK 经办人:楚涵",
+     "sortKey": "2025-09-15"
+    },
+    {
+     "date": "2025-09-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20250922 入库 经办人:楚涵",
+     "sortKey": "2025-09-22"
+    },
+    {
+     "date": "2025-11-05",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Messika Interview DIT",
+     "note": "20251105 出库 Messika Interview DIT 经办人:卓欣",
+     "sortKey": "2025-11-05"
+    },
+    {
+     "date": "2025-11-22",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "BV_CNY DIT",
+     "note": "20251122 出库BV_CNY DIT 经办人:楚涵",
+     "sortKey": "2025-11-22"
+    },
+    {
+     "date": "2025-11-26",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20251126 入库 经办人:志荣",
+     "sortKey": "2025-11-26"
+    },
+    {
+     "date": "2025-12-08",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "GUCCI CNY",
+     "note": "20251208 出库 GUCCI CNY 经办人:楚涵",
+     "sortKey": "2025-12-08"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-03-09",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Moose Knuckles",
+     "note": "20260309 出库 Moose Knuckles 经办人 卓欣",
+     "sortKey": "2026-03-09"
+    },
+    {
+     "date": "2026-03-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20260310 入库 经办人 卓欣",
+     "sortKey": "2026-03-10"
+    },
+    {
+     "date": "2026-03-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260320 出库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-20"
+    },
+    {
+     "date": "2026-03-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260323 入库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-23"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring",
+     "note": "20260328 出库 Cartier spring 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260328 入库 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-31",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": null,
+     "project": "BV 520/ QIXI 卓欣",
+     "note": "20260331 出库 BV 520/ QIXI 卓欣",
+     "sortKey": "2026-03-31"
+    },
+    {
+     "date": "2026-04-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260402 入库 卓欣",
+     "sortKey": "2026-04-02"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "BBR 卓欣",
+     "note": "20260424 出庫 BBR 卓欣",
+     "sortKey": "2026-04-24"
+    },
+    {
+     "date": "2026-04-26",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260426 入庫",
+     "sortKey": "2026-04-26"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "OUT",
+     "keyword": "还在使用中",
+     "person": null,
+     "target": null,
+     "project": "回来了但",
+     "note": "20261026 回来了但还在使用中",
+     "sortKey": "2026-10-26"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-09",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": "NIKE BB SP27",
+     "note": "20261109 入库 NIKE BB SP27 经办人 志荣",
+     "sortKey": "2026-11-09"
+    },
+    {
+     "date": "2026-11-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "BV27CNY",
+     "note": "20261112 出库 BV27CNY 经办人楚涵",
+     "sortKey": "2026-11-12"
+    },
+    {
+     "date": "2026-11-24",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261124 入库  经办人楚涵",
+     "sortKey": "2026-11-24"
+    },
+    {
+     "date": "2026-11-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Armani 27CNY",
+     "note": "20261126 出库 Armani 27CNY 经办人楚涵",
+     "sortKey": "2026-11-26"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人 楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D19",
+   "nameEn": "BGNing SSD 1TB",
+   "nameCn": "BGNing 手机磁吸固态硬盘 1TB",
+   "serial": "",
+   "brand": "BGNing",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D19_p1.jpg",
+     "thumb": "photos/thumbs/D19_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D19_s1.jpg",
+     "thumb": "photos/thumbs/D19_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-12-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "逸琳 STONE ISAND调色素材拷贝",
+     "project": "to逸琳 STONE ISAND调色素材拷贝",
+     "note": "20251210 出库 to逸琳 STONE ISAND调色素材拷贝 经办人:志荣",
+     "sortKey": "2025-12-10"
+    },
+    {
+     "date": "2025-12-11",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": "10 还回",
+     "note": "20251211 10 还回 入库 经办人 卓欣",
+     "sortKey": "2025-12-11"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣!",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣!",
+     "sortKey": "2025-12-22"
+    }
+   ]
+  },
+  {
+   "id": "D20",
+   "nameEn": "Samsung T7 SSD",
+   "nameCn": "三星T7(4TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "客户",
+   "sheetStatus": "客户",
+   "inferredStatus": "在库",
+   "clientOwned": true,
+   "fill": "FFF57AC0",
+   "photos": [
+    {
+     "src": "photos/D20_p1.jpg",
+     "thumb": "photos/thumbs/D20_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D20_s1.jpg",
+     "thumb": "photos/thumbs/D20_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": "卡姐to志荣(要还给客户,其他项目勿动)",
+     "project": "NIKE BB SP27 客户to卡姐to志荣(要还给客户,其他项目勿动)",
+     "note": "20261105 入库 NIKE BB SP27 客户to卡姐to志荣(要还给客户,其他项目勿动)",
+     "sortKey": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "D21",
+   "nameEn": "Samsung T7 SSD",
+   "nameCn": "三星T7(4TB)",
+   "serial": "",
+   "brand": "Samsung 三星",
+   "kind": "SSD 固态硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "客户",
+   "sheetStatus": "客户",
+   "inferredStatus": "使用中",
+   "clientOwned": true,
+   "fill": "FFF57AC0",
+   "photos": [],
+   "serials": [
+    {
+     "src": "photos/D21_s1.jpg",
+     "thumb": "photos/thumbs/D21_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": "卡姐to志荣(要还给客户,其他项目勿动)",
+     "project": "NIKE BB SP27 客户to卡姐to志荣(要还给客户,其他项目勿动)",
+     "note": "20261105 入库 NIKE BB SP27 客户to卡姐to志荣(要还给客户,其他项目勿动)",
+     "sortKey": "2026-11-05"
+    },
+    {
+     "date": "2026-11-27",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "卡姐to TC",
+     "project": "NIKE BB SP27 志荣to卡姐to TC",
+     "note": "20261127 出库 NIKE BB SP27 志荣to卡姐to TC",
+     "sortKey": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "D22",
+   "nameEn": "LACIE HDD (5TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(5TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "5TB",
+    "gb": 5120
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D22_p1.jpg",
+     "thumb": "photos/thumbs/D22_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D22_s1.jpg",
+     "thumb": "photos/thumbs/D22_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-12-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20251212入库",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2025-12-29",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "johnny",
+     "project": "grotto 调色 卓欣to johnny",
+     "note": "20251229 出库 grotto 调色 卓欣to johnny",
+     "sortKey": "2025-12-29"
+    },
+    {
+     "date": "2026-03-16",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20260316 入库 经办人 卓欣",
+     "sortKey": "2026-03-16"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "BBR 卓欣",
+     "note": "20260424 出庫 BBR 卓欣",
+     "sortKey": "2026-04-24"
+    },
+    {
+     "date": "2026-04-30",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260430 入庫",
+     "sortKey": "2026-04-30"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "TC",
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY to TC 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-17",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": "TC",
+     "project": "StoneIsland27CNY",
+     "note": "20261117 入库 StoneIsland27CNY to TC 经办人楚涵",
+     "sortKey": "2026-11-17"
+    },
+    {
+     "date": "2026-11-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261120 出库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-20"
+    },
+    {
+     "date": "2026-11-30",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20261130 入库 经办人 志荣",
+     "sortKey": "2026-11-30"
+    },
+    {
+     "date": "2026-11-30",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "johnny",
+     "project": "Cartier EOY",
+     "note": "20261130 出库 Cartier EOY 经办人 志荣 to johnny",
+     "sortKey": "2026-11-30"
+    },
+    {
+     "date": "2026-12-07",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "TC",
+     "project": "Johnny",
+     "note": "20261207 出库 Johnny to TC",
+     "sortKey": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "D23",
+   "nameEn": "LACIE HDD (4TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(4TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D23_p1.jpg",
+     "thumb": "photos/thumbs/D23_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D23_s1.jpg",
+     "thumb": "photos/thumbs/D23_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-30",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20261130 入库 经办人 志荣",
+     "sortKey": "2026-11-30"
+    },
+    {
+     "date": "2026-11-30",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "johnny",
+     "project": "Cartier EOY",
+     "note": "20261130 出库 Cartier EOY 经办人 志荣 to johnny",
+     "sortKey": "2026-11-30"
+    },
+    {
+     "date": "2026-12-07",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "TC",
+     "project": "Johnny",
+     "note": "20261207 出库 Johnny to TC",
+     "sortKey": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "D24",
+   "nameEn": "LACIE HDD (5TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(5TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "5TB",
+    "gb": 5120
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D24_p1.jpg",
+     "thumb": "photos/thumbs/D24_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D24_s1.jpg",
+     "thumb": "photos/thumbs/D24_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-12-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20251212入库",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2025-12-29",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "johnny",
+     "project": "grotto 调色 卓欣to johnny",
+     "note": "20251229 出库 grotto 调色 卓欣to johnny",
+     "sortKey": "2025-12-29"
+    },
+    {
+     "date": "2026-03-16",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20260316 入库 经办人 卓欣",
+     "sortKey": "2026-03-16"
+    },
+    {
+     "date": "2026-03-31",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": null,
+     "project": "BV 520/ QIXI 给调色 卓欣",
+     "note": "20260331 出库 BV 520/ QIXI 给调色 卓欣",
+     "sortKey": "2026-03-31"
+    },
+    {
+     "date": "2026-05-12",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260512 入庫",
+     "sortKey": "2026-05-12"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "D25",
+   "nameEn": "LACIE HDD (4TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(4TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D25_p1.jpg",
+     "thumb": "photos/thumbs/D25_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D25_s1.jpg",
+     "thumb": "photos/thumbs/D25_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-06-06",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "婧雯",
+     "project": "Burberry CVD 调色",
+     "note": "20250606 出库 Burberry CVD 调色 经办人:志荣to婧雯",
+     "sortKey": "2025-06-06"
+    },
+    {
+     "date": "2025-09-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250905 入库 经办人:志荣",
+     "sortKey": "2025-09-05"
+    },
+    {
+     "date": "2025-09-15",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "靖雯HK",
+     "project": "to靖雯HK",
+     "note": "20250915 出库to靖雯HK 经办人:楚涵",
+     "sortKey": "2025-09-15"
+    },
+    {
+     "date": "2025-09-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20250922 入库 经办人:楚涵",
+     "sortKey": "2025-09-22"
+    },
+    {
+     "date": "2025-12-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": "卓欣",
+     "project": "StoneIsland 10",
+     "note": "20251202 入库 StoneIsland 10 to 卓欣",
+     "sortKey": "2025-12-02"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "BBR 卓欣",
+     "note": "20260424 出庫 BBR 卓欣",
+     "sortKey": "2026-04-24"
+    },
+    {
+     "date": "2026-04-30",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260430 入庫",
+     "sortKey": "2026-04-30"
+    },
+    {
+     "date": "2026-10-22",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "Moncler 卓欣",
+     "note": "20261022 Moncler入庫 卓欣",
+     "sortKey": "2026-10-22"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "online",
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY to online 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261112 入库 经办人楚涵",
+     "sortKey": "2026-11-12"
+    },
+    {
+     "date": "2026-11-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261120 出库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "D26",
+   "nameEn": "LACIE HDD (4TB)\n(micro USB 3.0)",
+   "nameCn": "莱斯 机械硬盘(4TB)(micro USB 3.0)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D26_p1.jpg",
+     "thumb": "photos/thumbs/D26_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D26_s1.jpg",
+     "thumb": "photos/thumbs/D26_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-06-06",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "婧雯",
+     "project": "Burberry CVD 调色",
+     "note": "20250606 出库 Burberry CVD 调色 经办人:志荣to婧雯",
+     "sortKey": "2025-06-06"
+    },
+    {
+     "date": "2025-09-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250905 入库 经办人:志荣",
+     "sortKey": "2025-09-05"
+    },
+    {
+     "date": "2025-11-18",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": "逸林 Footage for Maje 调色",
+     "project": null,
+     "note": "20251118 出库 经办人:卓欣 to 逸林 Footage for Maje 调色",
+     "sortKey": "2025-11-18"
+    },
+    {
+     "date": "2026-02-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260202 入库 卓欣",
+     "sortKey": "2026-02-02"
+    },
+    {
+     "date": "2026-04-13",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring for Gemma",
+     "note": "20260413 出库 Cartier spring for  Gemma 经办人:志荣",
+     "sortKey": "2026-04-13"
+    },
+    {
+     "date": "2026-05-09",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260509 入库 经办人:志荣",
+     "sortKey": "2026-05-09"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY 视频DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY 视频DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20261026 入库 经办人 志荣",
+     "sortKey": "2026-10-26"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "online",
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY to online 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-12",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261112 入库 经办人楚涵",
+     "sortKey": "2026-11-12"
+    },
+    {
+     "date": "2026-11-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Alaia27CNY",
+     "note": "20261120 出库 Alaia27CNY 经办人楚涵",
+     "sortKey": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "D27",
+   "nameEn": "LACIE HDD (2TB)\n(micro USB 3.0)",
+   "nameCn": "莱斯 机械硬盘(2TB)(micro USB 3.0)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D27_p1.jpg",
+     "thumb": "photos/thumbs/D27_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D27_s1.jpg",
+     "thumb": "photos/thumbs/D27_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-06-06",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": "婧雯",
+     "project": "Burberry CVD 调色",
+     "note": "20250606 出库 Burberry CVD 调色 经办人:志荣to婧雯",
+     "sortKey": "2025-06-06"
+    },
+    {
+     "date": "2025-09-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250905 入库 经办人:志荣",
+     "sortKey": "2025-09-05"
+    },
+    {
+     "date": "2025-01-21",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": "kinsang",
+     "target": "esmee to gucci客户",
+     "project": "1 GUCCI 26CNY",
+     "note": "202501211 离家出走 GUCCI 26CNY经办人:kinsang to esmee to gucci客户",
+     "sortKey": "2025-01-21"
+    }
+   ]
+  },
+  {
+   "id": "D28",
+   "nameEn": "LACIE HDD (2TB)\n(micro USB 3.0)",
+   "nameCn": "莱斯 机械硬盘(2TB)(micro USB 3.0)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D28_p1.jpg",
+     "thumb": "photos/thumbs/D28_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D28_s1.jpg",
+     "thumb": "photos/thumbs/D28_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "給Moose Knuckles 調色",
+     "note": "20260424 出庫 給Moose Knuckles 調色",
+     "sortKey": "2026-04-24"
+    }
+   ]
+  },
+  {
+   "id": "D29",
+   "nameEn": "LACIE HDD (2TB)\n(micro USB 3.0)",
+   "nameCn": "莱斯 机械硬盘(2TB)(micro USB 3.0)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D29_p1.jpg",
+     "thumb": "photos/thumbs/D29_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D29_s1.jpg",
+     "thumb": "photos/thumbs/D29_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": "(有gucci 素材 先别删除)",
+     "note": "20251222 入库 经办人 卓欣 (有gucci 素材 先别删除)",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-04-24",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260424 入庫",
+     "sortKey": "2026-04-24"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "(Gucci CVD 素材)",
+     "note": "20260727 入庫 (Gucci CVD 素材)",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-22",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "Moncler 卓欣",
+     "note": "20261022 Moncler入庫 卓欣",
+     "sortKey": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "id": "D30",
+   "nameEn": "LACIE HDD (5TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(5TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "5TB",
+    "gb": 5120
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D30_p1.jpg",
+     "thumb": "photos/thumbs/D30_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D30_s1.jpg",
+     "thumb": "photos/thumbs/D30_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": "zoey",
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣  to zoey",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-07-03",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": "zoey",
+     "target": "卓欣",
+     "project": null,
+     "note": "20250703 入庫  经办人:zoey to 卓欣",
+     "sortKey": "2025-07-03"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-07",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20250707 入库",
+     "sortKey": "2025-07-07"
+    },
+    {
+     "date": "2025-12-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": "卓欣",
+     "project": "Stone Island, 10",
+     "note": "20251202 入库 Stone Island, 10 to 卓欣",
+     "sortKey": "2025-12-02"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-03-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260320 出库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-20"
+    },
+    {
+     "date": "2026-03-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260323 入库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-23"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Cartier spring",
+     "note": "20260328 出库 Cartier spring 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-03-28",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20260328 入库 经办人 志荣",
+     "sortKey": "2026-03-28"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY 视频DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY 视频DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "for Burberry 27CNY 後期",
+     "note": "20261026 出库 经办人 卓欣  for Burberry 27CNY 後期",
+     "sortKey": "2026-10-26"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D31",
+   "nameEn": "LACIE HDD (2TB)\n(micro USB 3.0)",
+   "nameCn": "莱斯 机械硬盘(2TB)(micro USB 3.0)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D31_p1.jpg",
+     "thumb": "photos/thumbs/D31_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D31_s1.jpg",
+     "thumb": "photos/thumbs/D31_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-16",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "程程",
+     "target": "FiFi",
+     "project": "MESSIKA",
+     "note": "20250716出库 MESSIKA 经办人:程程 to FiFi",
+     "sortKey": "2025-07-16"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "(Gucci CVD 素材)",
+     "note": "20260727 入庫 (Gucci CVD 素材)",
+     "sortKey": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "D32",
+   "nameEn": "LACIE HDD (4TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(4TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D32_p1.jpg",
+     "thumb": "photos/thumbs/D32_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D32_s1.jpg",
+     "thumb": "photos/thumbs/D32_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-10-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵陈洪",
+     "target": null,
+     "project": "迪桑特",
+     "note": "20251010 出库 迪桑特 经办人:楚涵陈洪",
+     "sortKey": "2025-10-10"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "D&G调色",
+     "note": "20251212 出库 D&G调色 经办人:楚涵",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2026-02-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Descente",
+     "note": "20260202 入库 Descente 经办人 卓欣",
+     "sortKey": "2026-02-02"
+    },
+    {
+     "date": "2026-05-12",
+     "action": "OUT",
+     "keyword": "出庫",
+     "person": null,
+     "target": null,
+     "project": "2 BBR 卓欣 給調色",
+     "note": "202600512 出庫 BBR 卓欣 給調色",
+     "sortKey": "2026-05-12"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY 视频DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY 视频DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "for Burberry 27CNY 後期",
+     "note": "20261026 出库 经办人 卓欣  for Burberry 27CNY 後期",
+     "sortKey": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "D33",
+   "nameEn": "LACIE HDD (2TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(2TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D33_p1.jpg",
+     "thumb": "photos/thumbs/D33_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D33_s1.jpg",
+     "thumb": "photos/thumbs/D33_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-11-05",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Messika Interview DIT",
+     "note": "20251105 出库 Messika Interview DIT 经办人:卓欣",
+     "sortKey": "2025-11-05"
+    },
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "2025-11-05"
+    },
+    {
+     "date": "2025-12-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Grotto Blackstone",
+     "note": "20251212 出库 Grotto Blackstone 经办人 卓欣",
+     "sortKey": "2025-12-12"
+    },
+    {
+     "date": "2025-12-22",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20251222 入库 经办人 卓欣",
+     "sortKey": "2025-12-22"
+    },
+    {
+     "date": "2026-10-22",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "Moncler 卓欣",
+     "note": "20261022 Moncler入庫 卓欣",
+     "sortKey": "2026-10-22"
+    },
+    {
+     "date": "2026-11-02",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": null,
+     "target": "TC",
+     "project": "StoneIsland27CNY",
+     "note": "20261102 出库 StoneIsland27CNY to TC 经办人楚涵",
+     "sortKey": "2026-11-02"
+    },
+    {
+     "date": "2026-11-17",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": "TC",
+     "project": "StoneIsland27CNY",
+     "note": "20261117 入库 StoneIsland27CNY to TC 经办人楚涵",
+     "sortKey": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "D34",
+   "nameEn": "WD_HDD(5TB)(USB3.0-C)",
+   "nameCn": "西数 机械硬盘(5TB)(USB3.0-C)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "5TB",
+    "gb": 5120
+   },
+   "status": "使用中",
+   "sheetStatus": "使用中",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FFF54A45",
+   "photos": [
+    {
+     "src": "photos/D34_p1.jpg",
+     "thumb": "photos/thumbs/D34_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D34_s1.jpg",
+     "thumb": "photos/thumbs/D34_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-10",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20261210 入库 经办人楚涵",
+     "sortKey": "2026-12-10"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "ZRAR",
+     "note": "20261210 ZRAR出库 经办人楚涵",
+     "sortKey": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "D35",
+   "nameEn": "LACIE HDD (2TB)\n(micro USB 3.0)",
+   "nameCn": "莱斯 机械硬盘(2TB)(micro USB 3.0)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D35_p1.jpg",
+     "thumb": "photos/thumbs/D35_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D35_s1.jpg",
+     "thumb": "photos/thumbs/D35_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "Burberry CVD DIT",
+     "note": "20250523 出库 Burberry CVD DIT 经办人:志荣",
+     "sortKey": "2025-05-23"
+    },
+    {
+     "date": "2025-05-31",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20250531 入库 经办人:志荣",
+     "sortKey": "2025-05-31"
+    },
+    {
+     "date": "2025-07-01",
+     "action": "OUT",
+     "keyword": "送出",
+     "person": "志荣",
+     "target": "佳丽to客户",
+     "project": "MESSIKA BTS",
+     "note": "20250701 送出 MESSIKA BTS 经办人:志荣to佳丽to客户",
+     "sortKey": "2025-07-01"
+    }
+   ]
+  },
+  {
+   "id": "D36",
+   "nameEn": "LACIE HDD (2TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(2TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D36_p1.jpg",
+     "thumb": "photos/thumbs/D36_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D36_s1.jpg",
+     "thumb": "photos/thumbs/D36_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "OUT",
+     "keyword": "送出",
+     "person": null,
+     "target": "Johnny",
+     "project": "Hermes HK Teaser 卓欣",
+     "note": "20250706 送出 Hermes HK Teaser 卓欣 to Johnny",
+     "sortKey": "2025-07-06"
+    }
+   ]
+  },
+  {
+   "id": "D37",
+   "nameEn": "LACIE HDD (4TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(4TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D37_p1.jpg",
+     "thumb": "photos/thumbs/D37_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D37_s1.jpg",
+     "thumb": "photos/thumbs/D37_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-06-14",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20250614 入庫  经办人:卓欣",
+     "sortKey": "2025-06-14"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "OUT",
+     "keyword": "送出",
+     "person": null,
+     "target": "Johnny",
+     "project": "Hermes HK Teaser 卓欣",
+     "note": "20250706 送出 Hermes HK Teaser 卓欣 to Johnny",
+     "sortKey": "2025-07-06"
+    }
+   ]
+  },
+  {
+   "id": "D38",
+   "nameEn": "LACIE HDD (4TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(4TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "4TB",
+    "gb": 4096
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D38_p1.jpg",
+     "thumb": "photos/thumbs/D38_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D38_s1.jpg",
+     "thumb": "photos/thumbs/D38_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-12",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "D&G CVD DIT",
+     "note": "20250612 出库 D&G CVD DIT 经办人:卓欣",
+     "sortKey": "2025-06-12"
+    },
+    {
+     "date": "2025-06-14",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": "卓欣",
+     "target": null,
+     "project": null,
+     "note": "20250614 入庫 经办人:卓欣",
+     "sortKey": "2025-06-14"
+    },
+    {
+     "date": "2025-07-04",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "卓欣",
+     "target": null,
+     "project": "Hermes HK Teaser",
+     "note": "20250704 出库 Hermes HK Teaser 经办人:卓欣",
+     "sortKey": "2025-07-04"
+    },
+    {
+     "date": "2025-07-06",
+     "action": "OUT",
+     "keyword": "送出",
+     "person": null,
+     "target": "Johnny",
+     "project": "Hermes HK Teaser 卓欣",
+     "note": "20250706 送出 Hermes HK Teaser 卓欣 to Johnny",
+     "sortKey": "2025-07-06"
+    }
+   ]
+  },
+  {
+   "id": "D39",
+   "nameEn": "LACIE HDD (2TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(2TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D39_p1.jpg",
+     "thumb": "photos/thumbs/D39_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D39_s1.jpg",
+     "thumb": "photos/thumbs/D39_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260605 入库",
+     "sortKey": "2026-06-05"
+    }
+   ]
+  },
+  {
+   "id": "D40",
+   "nameEn": "LACIE HDD (2TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(2TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D40_p1.jpg",
+     "thumb": "photos/thumbs/D40_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D40_s1.jpg",
+     "thumb": "photos/thumbs/D40_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260605 入库",
+     "sortKey": "2026-06-05"
+    },
+    {
+     "date": "2026-06-07",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": null,
+     "target": "NIKE KID",
+     "project": null,
+     "note": "20260607 离家出走 to NIKE KID",
+     "sortKey": "2026-06-07"
+    }
+   ]
+  },
+  {
+   "id": "D41",
+   "nameEn": "LACIE HDD (2TB)(USB-C)",
+   "nameCn": "莱斯 机械硬盘(2TB)(USB-C)",
+   "serial": "",
+   "brand": "LaCie 莱斯",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D41_p1.jpg",
+     "thumb": "photos/thumbs/D41_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D41_s1.jpg",
+     "thumb": "photos/thumbs/D41_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-05",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "20260605 入库",
+     "sortKey": "2026-06-05"
+    },
+    {
+     "date": "2026-06-07",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": null,
+     "target": "NIKE KID",
+     "project": null,
+     "note": "20260607 离家出走 to NIKE KID",
+     "sortKey": "2026-06-07"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "回家了",
+     "person": null,
+     "target": null,
+     "project": "又 卓欣",
+     "note": "20260727 又回家了 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-22",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "Moncler 卓欣",
+     "note": "20261022 Moncler入庫 卓欣",
+     "sortKey": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "id": "D42",
+   "nameEn": "SEAGATE HDD(USB3.0  1T)",
+   "nameCn": "希捷 机械硬盘(USB3.0 1T)",
+   "serial": "",
+   "brand": "Seagate 希捷",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "使用中",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D42_p1.jpg",
+     "thumb": "photos/thumbs/D42_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D42_s1.jpg",
+     "thumb": "photos/thumbs/D42_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-04-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "卡姐 LULU_UVP 客户",
+     "project": null,
+     "note": "20260410 出库 经办人 裤裤 to 卡姐 LULU_UVP 客户",
+     "sortKey": "2026-04-10"
+    }
+   ]
+  },
+  {
+   "id": "D43",
+   "nameEn": "WD HDD(USB3.0  2T)",
+   "nameCn": "西数 机械硬盘(USB3.0 2T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D43_p1.jpg",
+     "thumb": "photos/thumbs/D43_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D43_s1.jpg",
+     "thumb": "photos/thumbs/D43_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    }
+   ]
+  },
+  {
+   "id": "D44",
+   "nameEn": "WD HDD(USB3.0  1T)",
+   "nameCn": "西数 机械硬盘(USB3.0 1T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D44_p1.jpg",
+     "thumb": "photos/thumbs/D44_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D44_s1.jpg",
+     "thumb": "photos/thumbs/D44_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-03-31",
+     "action": "PERM_OUT",
+     "keyword": "永久出库",
+     "person": null,
+     "target": null,
+     "project": "BV 520/ QIXI 平面素材给客户",
+     "note": "20260331 永久出库 BV 520/ QIXI 平面素材给客户",
+     "sortKey": "2026-03-31"
+    }
+   ]
+  },
+  {
+   "id": "D45",
+   "nameEn": "WD HDD(USB3.0  1T)",
+   "nameCn": "西数 机械硬盘(USB3.0 1T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D45_p1.jpg",
+     "thumb": "photos/thumbs/D45_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D45_s1.jpg",
+     "thumb": "photos/thumbs/D45_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    }
+   ]
+  },
+  {
+   "id": "D46",
+   "nameEn": "WD HDD(USB3.0  1T)",
+   "nameCn": "西数 机械硬盘(USB3.0 1T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "1TB",
+    "gb": 1024
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D46_p1.jpg",
+     "thumb": "photos/thumbs/D46_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D46_s1.jpg",
+     "thumb": "photos/thumbs/D46_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    }
+   ]
+  },
+  {
+   "id": "D47",
+   "nameEn": "WD HDD(USB3.0  5T)",
+   "nameCn": "西数 机械硬盘(USB3.0 5T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "5TB",
+    "gb": 5120
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D47_p1.jpg",
+     "thumb": "photos/thumbs/D47_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D47_s1.jpg",
+     "thumb": "photos/thumbs/D47_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2025-10-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵陈洪",
+     "target": null,
+     "project": "迪桑特",
+     "note": "20251010 迪桑特出库 经办人:楚涵陈洪",
+     "sortKey": "2025-10-10"
+    },
+    {
+     "date": "2026-02-02",
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260202 入库 卓欣",
+     "sortKey": "2026-02-02"
+    },
+    {
+     "date": "2026-06-23",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": null,
+     "project": "26GUCCI_CVD",
+     "note": "20260623 出库 26GUCCI_CVD 经办人 裤裤",
+     "sortKey": "2026-06-23"
+    },
+    {
+     "date": "2026-07-27",
+     "action": "IN",
+     "keyword": "入庫",
+     "person": null,
+     "target": null,
+     "project": "卓欣",
+     "note": "20260727 入庫 卓欣",
+     "sortKey": "2026-07-27"
+    },
+    {
+     "date": "2026-10-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "志荣",
+     "target": null,
+     "project": "for Burberry 27CNY 视频DIT",
+     "note": "20261020 出库 经办人 志荣  for Burberry 27CNY 视频DIT",
+     "sortKey": "2026-10-20"
+    },
+    {
+     "date": "2026-10-26",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "志荣",
+     "target": null,
+     "project": null,
+     "note": "20261026 入库 经办人 志荣",
+     "sortKey": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "D48",
+   "nameEn": "WD HDD(USB3.0  2T)",
+   "nameCn": "西数 机械硬盘(USB3.0 2T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D48_p1.jpg",
+     "thumb": "photos/thumbs/D48_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D48_s1.jpg",
+     "thumb": "photos/thumbs/D48_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-04-10",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "裤裤",
+     "target": "卡姐 LULU_UVP",
+     "project": null,
+     "note": "20260410 出库 经办人 裤裤 to 卡姐 LULU_UVP",
+     "sortKey": "2026-04-10"
+    },
+    {
+     "date": "2026-05-08",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "裤裤",
+     "target": null,
+     "project": null,
+     "note": "20260508 入库  经办人 裤裤",
+     "sortKey": "2026-05-08"
+    },
+    {
+     "date": "2026-06-05",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": "裤裤",
+     "target": "NIKE KID",
+     "project": null,
+     "note": "20260605 离家出走  经办人 裤裤 to NIKE KID",
+     "sortKey": "2026-06-05"
+    }
+   ]
+  },
+  {
+   "id": "D49",
+   "nameEn": "WD HDD(USB3.0  2T)",
+   "nameCn": "西数 机械硬盘(USB3.0 2T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D49_p1.jpg",
+     "thumb": "photos/thumbs/D49_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D49_s1.jpg",
+     "thumb": "photos/thumbs/D49_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-03-20",
+     "action": "OUT",
+     "keyword": "出库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260320 出库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-20"
+    },
+    {
+     "date": "2026-03-23",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": "Cartier520",
+     "note": "20260323 入库 Cartier520 经办人 楚涵",
+     "sortKey": "2026-03-23"
+    }
+   ]
+  },
+  {
+   "id": "D50",
+   "nameEn": "WD HDD(USB3.0  2T)",
+   "nameCn": "西数 机械硬盘(USB3.0 2T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "2TB",
+    "gb": 2048
+   },
+   "status": "在库",
+   "sheetStatus": "在库",
+   "inferredStatus": "在库",
+   "clientOwned": false,
+   "fill": "FFFFFFFF",
+   "photos": [
+    {
+     "src": "photos/D50_p1.jpg",
+     "thumb": "photos/thumbs/D50_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D50_s1.jpg",
+     "thumb": "photos/thumbs/D50_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": null,
+     "action": "IN",
+     "keyword": "入库",
+     "person": null,
+     "target": null,
+     "project": null,
+     "note": "入库",
+     "sortKey": "0000-00-00"
+    },
+    {
+     "date": "2026-06-05",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": "裤裤",
+     "target": "NIKE KID",
+     "project": null,
+     "note": "20260605 经办人 裤裤 离家出走  to NIKE KID",
+     "sortKey": "2026-06-05"
+    },
+    {
+     "date": "2026-08-04",
+     "action": "IN",
+     "keyword": "入库",
+     "person": "楚涵",
+     "target": null,
+     "project": null,
+     "note": "20260804 入库 经办人楚涵",
+     "sortKey": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "id": "D51",
+   "nameEn": "WD HDD(USB3.0  5T)",
+   "nameCn": "西数 机械硬盘(USB3.0 5T)",
+   "serial": "",
+   "brand": "WD 西数",
+   "kind": "HDD 机械硬盘",
+   "capacity": {
+    "label": "5TB",
+    "gb": 5120
+   },
+   "status": "永久出库",
+   "sheetStatus": "永久出库",
+   "inferredStatus": "永久出库",
+   "clientOwned": false,
+   "fill": "FF8F959E",
+   "photos": [
+    {
+     "src": "photos/D51_p1.jpg",
+     "thumb": "photos/thumbs/D51_p1.jpg"
+    }
+   ],
+   "serials": [
+    {
+     "src": "photos/D51_s1.jpg",
+     "thumb": "photos/thumbs/D51_s1.jpg"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-05",
+     "action": "LOST",
+     "keyword": "离家出走",
+     "person": "裤裤",
+     "target": "NIKE KID",
+     "project": null,
+     "note": "20260605 经办人 裤裤 离家出走  to NIKE KID",
+     "sortKey": "2026-06-05"
+    }
+   ]
+  }
+ ]
+}
