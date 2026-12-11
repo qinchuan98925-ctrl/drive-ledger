@@ -49,3 +49,25 @@ build_drives.py     csv → 数据（兜底）
 3. 稍等片刻，访问 `https://<用户名>.github.io/<仓库名>/` 即可。
 
 > 页面使用相对路径，`file://` 打开和 Pages 部署都能正常显示照片。
+
+## 部署到 Vercel（云后端，团队可访问）
+
+仓库里已带 `api/` 目录（Serverless 函数），Vercel 会自动把根目录当静态站点、`/api/*` 当接口。
+
+1. 用 GitHub 登录 [vercel.com](https://vercel.com)，**Add New → Project**，Import 本仓库；
+2. 在 **Environment Variables** 里填下面 5 个（值见本地 `feishu_config.json`，不要提交到仓库）：
+   - `FEISHU_APP_ID`
+   - `FEISHU_APP_SECRET`
+   - `BITABLE_APP_TOKEN`
+   - `DEV_TABLE_ID`
+   - `REC_TABLE_ID`
+3. 点 **Deploy**，完成后得到 `https://<项目名>.vercel.app`；
+4. 打开该地址，页面顶部出现「已连接飞书」即成功，团队可直接使用。
+
+> 本地调试仍可用 `python3 feishu_server.py`（监听 127.0.0.1:8765）。
+
+### 接口
+- `GET /api/health`
+- `GET /api/devices`
+- `POST /api/record`  `{deviceId, date, action, person, target, note}`
+- `POST /api/code`   `{deviceId, code}`
