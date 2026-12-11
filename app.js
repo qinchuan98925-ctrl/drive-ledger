@@ -48,7 +48,9 @@
   }
   const ov = (id) => store.overrides[id] || {};
   const customEvents = (id) => store.events[id] || [];
-  const codeOf = (dev) => (ov(dev.id).code || "").trim();
+  // 是否通过本地后端连接了飞书多维表格（连上后数据以飞书为准）
+  const SYNC = { on: false, map: null };
+  const codeOf = (dev) => (SYNC.on ? (dev.code || "") : (ov(dev.id).code || "")).trim();
 
   /* ---------------- 小工具 ---------------- */
   const $ = (s, r = document) => r.querySelector(s);
@@ -80,6 +82,7 @@
   }
 
   function eventsOf(dev) {
+    if (SYNC.on) return (dev.events || []).slice();  // 飞书数据优先
     const base = (dev.events || []).map((e) => ({ ...e }));
     const list = base.concat(customEvents(dev.id));
     list.sort((a, b) => {
@@ -106,6 +109,7 @@
   }
 
   function statusOf(dev) {
+    if (SYNC.on) return dev.status || "在库";  // 飞书多维表格为准
     const forced = ov(dev.id).status;
     if (forced) return forced;
     const lc = lastCustom(dev);
@@ -146,12 +150,67 @@
   /* 把原始数据 + 本机新增硬盘合并成 DEVICES，并重算派生行 */
   function rebuildAll() {
     DEVICES = RAW.devices.concat(store.devices || []).map((d, i) => ({ ...d, idx: i }));
+    if (SYNC.on && SYNC.map) {
+      DEVICES = DEVICES.map((d) => {
+        const s = SYNC.map[d.id];
+        if (!s) return d;
+        return {
+          ...d,
+          status: s.status || d.status,
+          inferredStatus: s.status || d.inferredStatus,
+          code: s.code || "",
+          serial: s.serial || d.serial,
+          clientOwned: !!s.clientOwned,
+          events: s.events || [],
+        };
+      });
+    }
     ALL = DEVICES.map(rowOf);
   }
 
   function setView(v) {
     state.view = v;
     [...document.querySelectorAll("#viewSeg button")].forEach((b) => b.classList.toggle("on", b.getAttribute("data-view") === v));
+  }
+
+  /* ---------------- 飞书同步（有后端时才启用） ---------------- */
+  async function refreshSync() {
+    try {
+      const d = await fetch("/api/devices").then((r) => r.json());
+      if (!d.ok) return false;
+      SYNC.map = {};
+      d.devices.forEach((x) => { SYNC.map[x.id] = x; });
+      rebuildAll();
+      render();
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  async function initSync() {
+    if (!/^https?:$/.test(location.protocol)) return;  // file:// 直接用静态数据
+    try {
+      const h = await fetch("/api/health").then((r) => r.json());
+      if (!h.ok || !h.configured) return;
+      SYNC.on = true;
+      await refreshSync();
+      render();
+    } catch (e) {
+      SYNC.on = false;  // 没有后端就保持静态
+    }
+  }
+
+  async function postJSON(path, body) {
+    try {
+      return await fetch(path, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      }).then((r) => r.json());
+    } catch (e) {
+      return null;
+    }
   }
 
   function filtered() {
@@ -203,8 +262,9 @@
     const evTotal = ALL.reduce((n, r) => n + r.events, 0);
     const photoTotal = ALL.reduce((n, r) => n + (r.dev.photos ? r.dev.photos.length : 0), 0);
     const undated = ALL.reduce((n, r) => n + r.evs.filter((e) => !e.date).length, 0);
-    $("#sub").textContent = `${RAW.meta.source.replace(/\.(xlsx|csv)$/i, "")} · ${ALL.length} 台设备 · ${evTotal} 条流水 · ${photoTotal} 张照片` +
-      (undated ? ` · ${undated} 条无日期` : "");
+    const syncTag = SYNC.on ? " · <b style=\"color:var(--in)\">已连接飞书</b>" : "";
+    $("#sub").innerHTML = esc(`${RAW.meta.source.replace(/\.(xlsx|csv)$/i, "")} · ${ALL.length} 台设备 · ${evTotal} 条流水 · ${photoTotal} 张照片`) +
+      (undated ? ` · ${undated} 条无日期` : "") + syncTag;
   }
 
   function countByStatus() {
@@ -567,7 +627,18 @@
     if (ok) { cb.onOk && cb.onOk(); } else { cb.onCancel && cb.onCancel(); }
   }
 
-  function applyCode(devId, val) {
+  async function applyCode(devId, val) {
+    if (SYNC.on) {
+      const r = await postJSON("/api/code", { deviceId: devId, code: val });
+      if (r && r.ok) {
+        await refreshSync();
+        if (currentId === devId && $("#drawer").classList.contains("on")) renderDrawer();
+        toast("已写回飞书");
+      } else {
+        toast("写回飞书失败");
+      }
+      return;
+    }
     store.overrides[devId] = { ...ov(devId), code: val };
     saveStore();
     render();
@@ -940,7 +1011,7 @@
   });
 
   // 新增流水（详情抽屉里的表单 + 登记视图里的大表单）
-  document.addEventListener("submit", (e) => {
+  document.addEventListener("submit", async (e) => {
     if (e.target.id !== "addForm" && e.target.id !== "logForm") return;
     e.preventDefault();
     const fd = new FormData(e.target);
@@ -952,6 +1023,17 @@
     const target = (fd.get("target") || "").trim();
     const note = (fd.get("note") || "").trim();
     const label = ACTION_LABEL[action] || "";
+
+    if (SYNC.on) {
+      const r = await postJSON("/api/record", { deviceId, date, action, person, target, note });
+      if (!r || !r.ok) { toast("写回飞书失败"); return; }
+      await refreshSync();
+      if (e.target.id === "logForm") { e.target.target.value = ""; e.target.note.value = ""; }
+      else renderDrawer();
+      toast("已写回飞书：" + label + (target ? " → " + target : ""));
+      return;
+    }
+
     const autoNote = [date, label, target, person && "经办人 " + person].filter(Boolean).join(" ");
     store.events[deviceId] = customEvents(deviceId).concat([{
       date, action, person: person || null, target: target || null,
@@ -1049,12 +1131,13 @@
   }
   rebuildAll();
   render();
+  initSync();
 
   /* 供自动化自测 / 未来二次开发使用（不影响页面） */
   window.__drives = {
-    get DEVICES() { return DEVICES; }, get ALL() { return ALL; }, state, store,
+    get DEVICES() { return DEVICES; }, get ALL() { return ALL; }, state, store, SYNC,
     statusOf, eventsOf, rowOf, filtered, shortName, isClientOwned, codeOf,
     openDrawer, closeDrawer, render, renderDrawer, renderList, renderStats, renderRail,
-    todayISO, daysBetween, rebuildAll,
+    todayISO, daysBetween, rebuildAll, refreshSync, initSync,
   };
 })();
