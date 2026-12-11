@@ -27,6 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(HERE, "feishu_config.json")
 API = "https://open.feishu.cn/open-apis"
 PORT = int(os.environ.get("PORT", "8765"))
+HOST = os.environ.get("HOST", "0.0.0.0")  # 0.0.0.0 = 允许同局域网访问
 
 ACTION_LABEL = {"IN": "入库", "OUT": "出库", "LOST": "永久出库", "CHECK": "检查在库",
                 "PERM_OUT": "永久出库", "UNKNOWN": "记录"}
@@ -258,11 +259,24 @@ class Handler(SimpleHTTPRequestHandler):
         return self._json({"ok": False, "error": "not found"}, 404)
 
 
+def local_ip():
+    import socket
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    try:
+        s.connect(("8.8.8.8", 80))
+        return s.getsockname()[0]
+    except Exception:
+        return "127.0.0.1"
+    finally:
+        s.close()
+
+
 if __name__ == "__main__":
     cfg = load_config()
     print("=" * 52)
     print("移动硬盘台账 · 本地服务")
-    print("地址: http://127.0.0.1:%d" % PORT)
+    print("本机地址:  http://127.0.0.1:%d" % PORT)
+    print("局域网地址: http://%s:%d  <- 同事用这个" % (local_ip(), PORT))
     print("飞书多维表格: %s" % ("已配置" if cfg else "未配置（feishu_config.json）"))
     print("=" * 52)
-    ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+    ThreadingHTTPServer((HOST, PORT), Handler).serve_forever()
