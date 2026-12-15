@@ -185,13 +185,17 @@ def add_record(cfg, body):
     return r
 
 
-def set_code(cfg, body):
-    rec = find_device_record(cfg, body.get("deviceId", ""))
+def set_field(cfg, device_id, fields):
+    rec = find_device_record(cfg, device_id)
     if not rec:
         return {"code": -1, "msg": "device not found"}
     return feishu(cfg, "PUT", "/bitable/v1/apps/%s/tables/%s/records/%s" % (
         cfg["bitable_app_token"], cfg["dev_table_id"], rec["record_id"]),
-        {"fields": {"编号": body.get("code", "")}})
+        {"fields": fields})
+
+
+def set_code(cfg, body):
+    return set_field(cfg, body.get("deviceId", ""), {"编号": body.get("code", "")})
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -253,6 +257,22 @@ class Handler(SimpleHTTPRequestHandler):
                 return self._json({"ok": False, "error": "未配置"}, 400)
             try:
                 r = set_code(cfg, body)
+                return self._json({"ok": r.get("code") == 0, "result": r})
+            except Exception as e:
+                return self._json({"ok": False, "error": str(e)}, 500)
+        if path == "/api/status":
+            if not cfg:
+                return self._json({"ok": False, "error": "未配置"}, 400)
+            try:
+                r = set_field(cfg, body.get("deviceId", ""), {"状态": body.get("status", "")})
+                return self._json({"ok": r.get("code") == 0, "result": r})
+            except Exception as e:
+                return self._json({"ok": False, "error": str(e)}, 500)
+        if path == "/api/client":
+            if not cfg:
+                return self._json({"ok": False, "error": "未配置"}, 400)
+            try:
+                r = set_field(cfg, body.get("deviceId", ""), {"客户资产": bool(body.get("clientOwned"))})
                 return self._json({"ok": r.get("code") == 0, "result": r})
             except Exception as e:
                 return self._json({"ok": False, "error": str(e)}, 500)

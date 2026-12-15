@@ -958,7 +958,8 @@
     if (t.classList && t.classList.contains("code-input")) {
       const devId = t.getAttribute("data-dev");
       if (!devId) return;
-      const oldVal = (ov(devId).code || "").trim();
+      const _dev = DEVICES.find((d) => d.id === devId);
+      const oldVal = ((_dev ? codeOf(_dev) : "") || ov(devId).code || "").trim();
       const newVal = t.value.trim();
       if (newVal === oldVal) return;
       if (oldVal) {
@@ -980,7 +981,8 @@
     if (!id) return;
     const t = e.target;
     if (t.id === "f-code") {
-      const oldVal = (ov(id).code || "").trim();
+      const _dev = DEVICES.find((d) => d.id === id);
+      const oldVal = ((_dev ? codeOf(_dev) : "") || ov(id).code || "").trim();
       const newVal = t.value.trim();
       if (newVal === oldVal) return;
       if (oldVal) {
@@ -1000,11 +1002,26 @@
       saveStore(); render(); renderDrawer();
       toast("已保存");
     } else if (t.id === "f-status") {
+      if (SYNC.on) {
+        if (!t.value) { toast("飞书里状态要选一个值"); return; }
+        postJSON("/api/status", { deviceId: id, status: t.value }).then(async (r) => {
+          if (r && r.ok) { await refreshSync(); renderDrawer(); toast("已写回飞书"); }
+          else toast("写回飞书失败");
+        });
+        return;
+      }
       store.overrides[id] = { ...ov(id) };
       if (t.value) store.overrides[id].status = t.value;
       else delete store.overrides[id].status;
       saveStore(); renderDrawer(); render();
     } else if (t.id === "f-client") {
+      if (SYNC.on) {
+        postJSON("/api/client", { deviceId: id, clientOwned: t.checked }).then(async (r) => {
+          if (r && r.ok) { await refreshSync(); renderDrawer(); toast("已写回飞书"); }
+          else toast("写回飞书失败");
+        });
+        return;
+      }
       store.overrides[id] = { ...ov(id), clientOwned: t.checked };
       saveStore(); renderDrawer(); render();
     }
