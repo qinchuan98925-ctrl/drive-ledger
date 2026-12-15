@@ -13,3 +13,6 @@ dom.html
 diag.html
 selftest.html
 node_modules/
+
+# 数据备份（不入库）
+backups/

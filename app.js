@@ -502,7 +502,7 @@
               <input type="hidden" name="action" value="OUT">
             </div>
             <div class="full"><label>设备（搜索后点选）</label>
-              <input id="logDeviceSearch" placeholder="输入品牌 / 型号 / 编号，如 LaCie、T7 或 D01" value="${esc(logQ)}">
+              <input id="logDeviceSearch" placeholder="输入品牌 / 型号 / 贴盘编号，如 LaCie、T7、A-01 或 D01" value="${esc(logQ)}">
               <div class="log-devs" id="logDeviceList"></div>
               <input type="hidden" id="logDeviceId">
               <div id="logDeviceSel" class="log-sel"></div>
@@ -529,7 +529,7 @@
     const rows = ALL.filter((r) => {
       if (!q) return true;
       const d = r.dev;
-      return [d.nameCn, d.nameEn, d.id, d.brand, d.serial, r.name].join(" ").toLowerCase().includes(q);
+      return [d.nameCn, d.nameEn, d.id, d.brand, d.serial, r.name, codeOf(d)].join(" ").toLowerCase().includes(q);
     });
     el.innerHTML = rows.map((r) => {
       const d = r.dev;
